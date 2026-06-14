@@ -1,0 +1,58 @@
+{
+  "name": "@terminalzero/oxc-config-expo",
+  "version": "0.1.0",
+  "description": "Shared oxlint + oxfmt configuration for Expo / React Native + TypeScript projects.",
+  "keywords": [
+    "oxc",
+    "oxlint",
+    "oxfmt",
+    "config",
+    "shared-config",
+    "expo",
+    "react-native",
+    "typescript",
+    "linter",
+    "formatter"
+  ],
+  "author": {
+    "name": "Terminal Zero",
+    "email": "hello@terminalzero.dev",
+    "url": "https://terminalzero.dev"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/terminalzero-dev/oxc-config-expo.git"
+  },
+  "homepage": "https://github.com/terminalzero-dev/oxc-config-expo#readme",
+  "bugs": "https://github.com/terminalzero-dev/oxc-config-expo/issues",
+  "type": "module",
+  "files": [
+    "oxlint.mjs",
+    "oxlint.d.ts",
+    "oxfmt.mjs",
+    "oxfmt.d.ts",
+    "plugins",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./oxlint": {
+      "types": "./oxlint.d.ts",
+      "default": "./oxlint.mjs"
+    },
+    "./oxfmt": {
+      "types": "./oxfmt.d.ts",
+      "default": "./oxfmt.mjs"
+    },
+    "./expo-plugin": "./plugins/expo.mjs",
+    "./package.json": "./package.json"
+  },
+  "peerDependencies": {
+    "oxfmt": ">=0.54.0",
+    "oxlint": ">=1.69.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
